@@ -1,0 +1,21 @@
+{
+  "aggregated_input_directories": [
+    "Surrogate_optimization\\runs\\ratio_study_parallel_formal_20260825\\ratio_0p00",
+    "Surrogate_optimization\\runs\\ratio_study_parallel_formal_20260825\\ratio_0p15",
+    "Surrogate_optimization\\runs\\ratio_study_parallel_formal_20260825\\ratio_0p25",
+    "Surrogate_optimization\\runs\\ratio_study_parallel_formal_20260825\\ratio_0p50",
+    "Surrogate_optimization\\runs\\ratio_study_parallel_formal_20260825\\ratio_0p75",
+    "Surrogate_optimization\\runs\\ratio_study_parallel_formal_20260825\\ratio_1p00"
+  ],
+  "de_ratios": [
+    0.0,
+    0.15,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "number_of_runs": 180,
+  "budget": 10000,
+  "checkpoint_step": 100
+}

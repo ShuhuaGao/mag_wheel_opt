@@ -1,0 +1,35 @@
+[project]
+name = "mag-wheel-opt"
+version = "0.1.0"
+description = "Surrogate-assisted optimal design of Halbach magnetic wheels for tubular steel structure inspection robots"
+readme = "readme.md"
+requires-python = ">=3.14, <3.15"
+dependencies = [
+    # Numerical computing and tabular data
+    "numpy",
+    "pandas",
+    "scipy",
+    # Machine learning utilities and saved scalers
+    "scikit-learn",
+    "joblib",
+    # Training, optimization, and analysis figures
+    "matplotlib",
+    "seaborn",
+    # PyTorch (GPU build from the PyTorch CUDA 13.0 index)
+    "torch>=2.11.0",
+]
+
+# GPU-enabled PyTorch.
+# PyTorch has no public `cu133` index, so we use the CUDA 13.0 (`cu130`)
+# builds, which are fully compatible with CUDA 13.3 drivers (CUDA 13.x is
+# backward-compatible within the same major version).
+# Reference: https://docs.astral.sh/uv/guides/integration/pytorch/#using-a-pytorch-index
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu130" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true

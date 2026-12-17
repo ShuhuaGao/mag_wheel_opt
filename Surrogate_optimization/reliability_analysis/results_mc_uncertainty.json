@@ -1,0 +1,251 @@
+{
+  "seed": 20261215,
+  "n_mc": 200000,
+  "thresholds": {
+    "baseline": {
+      "Fm_N": 72.85,
+      "G_tot_N": 2.02,
+      "G_body_N": 19.62,
+      "W_sys_N": 25.68,
+      "Fd_N": 49.29494737531113,
+      "SF_eff": 1.4778390865366087,
+      "alpha_deg": 22.70337619100419,
+      "gap_3pt_log_slope_fem_per_mm": 0.3902485740550234,
+      "gap_3pt_log_slope_exp_per_mm": 0.32534717969372806
+    },
+    "single_factor_to_sf1": {
+      "mu_crit": 0.2368322797715703,
+      "mu_drop_sigma_from_nom035": 5.658386011421484,
+      "delta_crit_fem_mm": 3.080417792145386,
+      "delta_crit_exp_mm": 3.208362640199919,
+      "h_crit_mm": 180.58036256369382,
+      "h_increase_pct": 140.77381675159177,
+      "W_crit_N": 37.9509077422601,
+      "W_increase_pct": 47.78390865366083,
+      "Fm_crit_N": 49.29494737531113,
+      "Fm_drop_pct": 32.333634350979914,
+      "dyn_crit_pct": 47.783908653660866
+    }
+  },
+  "main_scenarios": [
+    {
+      "scenario": "S1: Rated worst-pose (mu=0.353+-0.020, d=2+-0.10, mat=2%)",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 100.0,
+      "empirical_failure_pct": 0.0,
+      "n_failures": 0,
+      "pf_upper_95_clopper_pearson": 1.4978549188181866e-05,
+      "reliability_lower_95_pct": 99.99850214508118,
+      "mean_demand_ratio": 0.6873644922827359,
+      "q0_1_sf": 1.1415198232904655,
+      "q1_sf": 1.2158959706791348,
+      "q5_sf": 1.284489804313908,
+      "median_sf": 1.4598887819470192,
+      "mean_sf": 1.463566011431088,
+      "sd_sf": 0.1132273537221168
+    },
+    {
+      "scenario": "S2: Rated widened tol (mu=0.350+-0.025, d=2+-0.15, mat=3%)",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 99.97399999999999,
+      "empirical_failure_pct": 0.026,
+      "n_failures": 52,
+      "pf_upper_95_clopper_pearson": 0.0003275675765298149,
+      "reliability_lower_95_pct": 99.96724324234701,
+      "mean_demand_ratio": 0.694929326279441,
+      "q0_1_sf": 1.0472933144108592,
+      "q1_sf": 1.1381970275627007,
+      "q5_sf": 1.2225161317436413,
+      "median_sf": 1.446929122560563,
+      "mean_sf": 1.4539638632438951,
+      "sd_sf": 0.14797690960186016
+    },
+    {
+      "scenario": "S3: Multi-pipe & uniform-angle (Rp~U[100,300], d~U[1.5,2])",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 100.0,
+      "empirical_failure_pct": 0.0,
+      "n_failures": 0,
+      "pf_upper_95_clopper_pearson": 1.4978549188181866e-05,
+      "reliability_lower_95_pct": 99.99850214508118,
+      "mean_demand_ratio": 0.3780627847552594,
+      "q0_1_sf": 1.4885730046522958,
+      "q1_sf": 1.6491100414886297,
+      "q5_sf": 1.8344030446058144,
+      "median_sf": 2.634466431906587,
+      "mean_sf": null,
+      "sd_sf": null
+    },
+    {
+      "scenario": "S4: Moderate mu degradation (mu=0.310+-0.025, d=2+-0.10)",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 99.248,
+      "empirical_failure_pct": 0.752,
+      "n_failures": 1504,
+      "pf_upper_95_clopper_pearson": 0.007845587432845746,
+      "reliability_lower_95_pct": 99.21544125671542,
+      "mean_demand_ratio": 0.7854766240066117,
+      "q0_1_sf": 0.9251142029042086,
+      "q1_sf": 1.0112129348552372,
+      "q5_sf": 1.0874222639728348,
+      "median_sf": 1.2817455234674675,
+      "mean_sf": 1.2850846379741347,
+      "sd_sf": 0.12382736713933401
+    },
+    {
+      "scenario": "S5: Severe mu degradation (mu=0.290+-0.030, d=2+-0.10)",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 93.0625,
+      "empirical_failure_pct": 6.937500000000001,
+      "n_failures": 13875,
+      "pf_upper_95_clopper_pearson": 0.07031666642763774,
+      "reliability_lower_95_pct": 92.96833335723622,
+      "mean_demand_ratio": 0.8432225859222113,
+      "q0_1_sf": 0.7990959666870876,
+      "q1_sf": 0.8917093337702874,
+      "q5_sf": 0.9783236157756452,
+      "median_sf": 1.1988041042355961,
+      "mean_sf": 1.2023411779826696,
+      "sd_sf": 0.1397365953816538
+    }
+  ],
+  "crosscheck_scenarios": [
+    {
+      "scenario": "C1: Single-unit proto operational (mat=0%, d=2+-0.05)",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 100.0,
+      "empirical_failure_pct": 0.0,
+      "n_failures": 0,
+      "pf_upper_95_clopper_pearson": 1.4978549188181866e-05,
+      "reliability_lower_95_pct": 99.99850214508118,
+      "mean_demand_ratio": 0.6878415852101307,
+      "q0_1_sf": 1.1761218887574052,
+      "q1_sf": 1.2417089653639026,
+      "q5_sf": 1.3042915028481732,
+      "median_sf": 1.4584849952514203,
+      "mean_sf": 1.4602490148328011,
+      "sd_sf": 0.09677093813313205
+    },
+    {
+      "scenario": "C2: S1 using Exp gap curve instead of FEM gap curve",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 100.0,
+      "empirical_failure_pct": 0.0,
+      "n_failures": 0,
+      "pf_upper_95_clopper_pearson": 1.4978549188181866e-05,
+      "reliability_lower_95_pct": 99.99850214508118,
+      "mean_demand_ratio": 0.6890526955514453,
+      "q0_1_sf": 1.1491796421594094,
+      "q1_sf": 1.2190969225028243,
+      "q5_sf": 1.2856047032956626,
+      "median_sf": 1.4563614866081256,
+      "mean_sf": 1.459319740677586,
+      "sd_sf": 0.10841111193333351
+    },
+    {
+      "scenario": "C3: S1 anchored at COMSOL rep-angle (Fm=73.62, G_tot=2.07)",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 100.0,
+      "empirical_failure_pct": 0.0,
+      "n_failures": 0,
+      "pf_upper_95_clopper_pearson": 1.4978549188181866e-05,
+      "reliability_lower_95_pct": 99.99850214508118,
+      "mean_demand_ratio": 0.6840934161522704,
+      "q0_1_sf": 1.1466643489701445,
+      "q1_sf": 1.221921036058344,
+      "q5_sf": 1.2906682888663499,
+      "median_sf": 1.4667088499802408,
+      "mean_sf": 1.4705143933221636,
+      "sd_sf": 0.11343631850875048
+    },
+    {
+      "scenario": "C4: Horizontal pipe (theta=90, beta~U) under S1 rated",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 100.0,
+      "empirical_failure_pct": 0.0,
+      "n_failures": 0,
+      "pf_upper_95_clopper_pearson": 1.4978549188181866e-05,
+      "reliability_lower_95_pct": 99.99850214508118,
+      "mean_demand_ratio": 0.39115968729974726,
+      "q0_1_sf": 1.3811683940062,
+      "q1_sf": 1.4875434569840984,
+      "q5_sf": 1.5997573951806106,
+      "median_sf": 2.3565730327576295,
+      "mean_sf": null,
+      "sd_sf": null
+    },
+    {
+      "scenario": "C5: Horizontal pipe (theta=90, beta~U) under S5 severe mu",
+      "n_mc": 200000,
+      "empirical_no_slip_pct": 99.876,
+      "empirical_failure_pct": 0.124,
+      "n_failures": 248,
+      "pf_upper_95_clopper_pearson": 0.0013774617904016402,
+      "reliability_lower_95_pct": 99.86225382095984,
+      "mean_demand_ratio": 0.47719077242564484,
+      "q0_1_sf": 0.9905777986429176,
+      "q1_sf": 1.124932187920803,
+      "q5_sf": 1.2589413312841813,
+      "median_sf": 1.9484830772191062,
+      "mean_sf": null,
+      "sd_sf": null
+    }
+  ],
+  "sensitivity_s1_log_sf_linear_r2": [
+    {
+      "parameter": "mu",
+      "spearman_rho": 0.7168779108240074,
+      "log_sf_linear_r2_pct": 53.70815708126161
+    },
+    {
+      "parameter": "delta",
+      "spearman_rho": -0.4923048300390046,
+      "log_sf_linear_r2_pct": 25.957249499224517
+    },
+    {
+      "parameter": "xi_mat",
+      "spearman_rho": 0.24719840948365948,
+      "log_sf_linear_r2_pct": 6.665880357995718
+    },
+    {
+      "parameter": "h",
+      "spearman_rho": -0.1988161269638484,
+      "log_sf_linear_r2_pct": 4.305372015988832
+    },
+    {
+      "parameter": "xi_G",
+      "spearman_rho": -0.18922831396334522,
+      "log_sf_linear_r2_pct": 3.884832686781391
+    },
+    {
+      "parameter": "delta_dyn",
+      "spearman_rho": -0.1785837400142136,
+      "log_sf_linear_r2_pct": 3.3039099341847256
+    },
+    {
+      "parameter": "xi_rip",
+      "spearman_rho": 0.0951080083315862,
+      "log_sf_linear_r2_pct": 0.9331173779879018
+    },
+    {
+      "parameter": "xi_cyc",
+      "spearman_rho": 0.05867386267397385,
+      "log_sf_linear_r2_pct": 0.39035276894749266
+    },
+    {
+      "parameter": "xi_Gw",
+      "spearman_rho": -0.059089722062612746,
+      "log_sf_linear_r2_pct": 0.3765022599584266
+    },
+    {
+      "parameter": "Rp",
+      "spearman_rho": 0.02199813310460795,
+      "log_sf_linear_r2_pct": 0.057954341722529105
+    },
+    {
+      "parameter": "v_surf",
+      "spearman_rho": -0.00505681328659392,
+      "log_sf_linear_r2_pct": 0.0025151486934140766
+    }
+  ]
+}
